@@ -93,7 +93,7 @@ function Hero() {
 
         {/* Description */}
         <p
-          className="
+          className="paragraph
             mt-4
             mb-4
             max-w-[440px]

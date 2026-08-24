@@ -32,7 +32,7 @@ function Newsletter() {
         </h2>
 
         <p
-          className="
+          className="paragraph
             mt-2
             text-[8px]
             leading-relaxed

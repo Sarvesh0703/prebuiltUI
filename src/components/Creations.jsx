@@ -34,7 +34,7 @@ function Creations() {
           Our Latest Creations
         </h2>
 
-        <p className="mt-2 text-[8px] leading-relaxed text-[#8a8d95] sm:text-[15px]">
+        <p className="paragraph mt-2 text-[8px] leading-relaxed text-[#8a8d95] sm:text-[15px]">
           A visual collection of our most recent works - each piece crafted with
           intention, emotion, and style.
         </p>
@@ -66,7 +66,7 @@ function Creations() {
             </h3>
 
             {/* Description */}
-            <p className="mt-1 text-[15px] leading-relaxed text-[#838a93]">
+            <p className="mt-1 text-[15px] leading-relaxed text-[#838a93] paragraph">
               {item.description}
             </p>
           </article>

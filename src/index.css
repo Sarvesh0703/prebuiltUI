@@ -60,18 +60,35 @@ img {
   .install span {
     font-size: 12px;
   }
-  .sub-heading{
+  .sub-heading {
     font-size: 24px !important;
   }
-  .heading{
+  .heading {
     font-size: 30px;
   }
 
-  .faq-section .faq-ques{
+  .faq-section .faq-ques {
     font-size: 12px !important;
   }
 
-  .faq-section .answer-sec{
+  .faq-section .answer-sec {
     font-size: 11px !important;
+  }
+
+  .paragraph {
+    font-size: 12px !important;
+  }
+
+  .foot_bottom {
+    text-align: center;
+    font-size: 12px;
+  }
+
+  .social-icons {
+    justify-content: center;
+  }
+  .menubar{
+    font-size: 21px;
+    border: none;
   }
 }

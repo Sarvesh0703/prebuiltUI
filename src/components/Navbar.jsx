@@ -81,7 +81,7 @@ function Navbar() {
           {/* Hamburger */}
           <button
             onClick={() => setIsOpen(true)}
-            className="md:hidden flex w-9 h-9 items-center justify-center rounded-md border border-gray-200"
+            className="md:hidden flex w-9 h-9 items-center justify-center rounded-md"
           >
             <div className="space-y-1">
               <span className="block w-5 h-0.5 bg-gray-700"></span>
@@ -138,7 +138,7 @@ function Navbar() {
           {/* Close */}
           <button
             onClick={() => setIsOpen(false)}
-            className="flex h-9 w-9 items-center justify-center rounded-md border border-gray-200 text-xl text-gray-600"
+            className="menubar flex h-9 w-9 items-center justify-center rounded-md border border-gray-200 text-xl text-gray-600"
           >
             ×
           </button>

@@ -58,7 +58,7 @@ function FAQ() {
           FAQ's
         </h2>
 
-        <p className="mt-2 text-[8px] leading-relaxed text-[#8a8d95] sm:text-[14px]">
+        <p className="paragraph mt-2 text-[8px] leading-relaxed text-[#8a8d95] sm:text-[14px]">
           Looking for answers to your frequently asked questions? Check out our
           FAQ's section below to find.
         </p>

@@ -55,7 +55,7 @@ function Testimonials() {
           Our Testimonials
         </h2>
 
-        <p className="mt-2 text-[8px] leading-relaxed text-[#95a0aa] sm:text-[14px]">
+        <p className="paragraph mt-2 text-[8px] leading-relaxed text-[#95a0aa] sm:text-[14px]">
           Hear from our satisfied customers about the benefits of using SlideX.
           We love hearing from our customers.
         </p>
@@ -98,6 +98,7 @@ function Testimonials() {
                 text-[14px]
                 leading-relaxed
                 text-[#73767f]
+                paragraph
               "
             >
               “{item.text}”

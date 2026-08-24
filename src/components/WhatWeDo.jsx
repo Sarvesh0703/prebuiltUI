@@ -105,7 +105,7 @@ function WhatWeDo() {
 
         {/* Paragraph 1 */}
         <p
-          className="
+          className="paragraph
             max-w-[500px]
             text-[9px]
             text-gray-500
@@ -120,6 +120,7 @@ function WhatWeDo() {
         <p
           className="
             mt-3
+            paragraph
             max-w-[490px]
             text-[9px]
             text-gray-500
@@ -135,6 +136,7 @@ function WhatWeDo() {
         <p
           className="
             mt-3
+            paragraph
             max-w-[500px]
             text-[9px]
             text-gray-500

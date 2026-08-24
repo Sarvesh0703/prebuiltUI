@@ -156,6 +156,7 @@ function Footer() {
       <div className="border-t border-[#ededf1]">
         <div
           className="
+          foot_bottom
             mx-auto
             flex
             min-h-14
@@ -174,7 +175,7 @@ function Footer() {
           <span>© 2025 PrebuiltUI, All rights reserved.</span>
 
           {/* Social */}
-          <div className="flex items-center gap-4">
+          <div className="social-icons flex items-center gap-4">
             <a href="#" className="transition hover:text-[#6549ff]">
               Instagram
             </a>
