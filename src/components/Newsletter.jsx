@@ -21,7 +21,7 @@ function Newsletter() {
       {/* Heading */}
       <div className="mx-auto mb-10 max-w-[490px] text-center">
         <h2
-          className="
+          className="sub-heading
             text-[34px]
             font-semibold
             tracking-tight

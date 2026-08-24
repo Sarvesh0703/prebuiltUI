@@ -30,7 +30,7 @@ function Creations() {
     >
       {/* Section Heading */}
       <div className="mx-auto mb-10 max-w-[490px] text-center">
-        <h2 className="text-[34px] font-semibold tracking-tight text-[#2d3f5a]">
+        <h2 className="sub-heading text-[34px] font-semibold tracking-tight text-[#2d3f5a]">
           Our Latest Creations
         </h2>
 

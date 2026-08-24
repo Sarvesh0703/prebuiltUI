@@ -8,36 +8,62 @@ function Navbar() {
       {/* Navbar */}
       <div className="max-w-[1090px] mx-auto px-4 h-16 flex items-center justify-between">
         {/* Logo */}
-        
-        <a href="#">
-            <div className="flex items-center gap-2">
-          <div className="w-9 h-9 rounded-md text-[26px] bg-gradient-to-br from-indigo-500 to-purple-500 text-white flex items-center justify-center font-bold" style={{ fontFamily: 'var(--font-family-1)', fontStyle: 'italic' }}>
-            m
-          </div>
 
-          <span className="font-medium text-[#2d3f5a] text-[25px]" style={{ fontFamily: 'var(--font-family-1)' }}>material</span>
-        </div>
-          </a>
+        <a href="#">
+          <div className="flex items-center gap-2">
+            <div
+              className="w-9 h-8 rounded-md text-[28px] pb-2 bg-gradient-to-br from-indigo-500 to-purple-500 text-white flex items-center justify-center font-bold"
+              style={{
+                fontFamily: "var(--font-family-1)",
+                fontStyle: "italic",
+              }}
+            >
+              m
+            </div>
+
+            <span
+              className="font-medium text-[#2d3f5a] text-[25px]"
+              style={{ fontFamily: "var(--font-family-1)" }}
+            >
+              material
+            </span>
+          </div>
+        </a>
 
         {/* Desktop Menu */}
         <nav className="hidden md:flex items-center gap-7">
-          <a href="#" className="text-[15px] text-gray-600 hover:text-purple-600">
+          <a
+            href="#"
+            className="text-[15px] text-gray-600 hover:text-purple-600"
+          >
             Home
           </a>
 
-          <a href="#" className="text-[15px] text-gray-600 hover:text-purple-600">
+          <a
+            href="#"
+            className="text-[15px] text-gray-600 hover:text-purple-600"
+          >
             Products
           </a>
 
-          <a href="#" className="text-[15px] text-gray-600 hover:text-purple-600">
+          <a
+            href="#"
+            className="text-[15px] text-gray-600 hover:text-purple-600"
+          >
             Stories
           </a>
 
-          <a href="#" className="text-[15px] text-gray-600 hover:text-purple-600">
+          <a
+            href="#"
+            className="text-[15px] text-gray-600 hover:text-purple-600"
+          >
             Pricing
           </a>
 
-          <a href="#" className="text-[15px] text-gray-600 hover:text-purple-600">
+          <a
+            href="#"
+            className="text-[15px] text-gray-600 hover:text-purple-600"
+          >
             Docs
           </a>
         </nav>
@@ -45,7 +71,10 @@ function Navbar() {
         {/* Right */}
         <div className="flex items-center gap-2">
           {/* Sign Up */}
-          <button className="rounded-full bg-gradient-to-r from-indigo-500 to-purple-500 px-7 py-2 font-semibold text-white" style={{ fontSize: '14px' }}>
+          <button
+            className="rounded-full bg-gradient-to-r from-indigo-500 to-purple-500 px-7 py-2 font-semibold text-white"
+            style={{ fontSize: "14px" }}
+          >
             Sign Up
           </button>
 

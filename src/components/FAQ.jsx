@@ -54,7 +54,7 @@ function FAQ() {
     >
       {/* Heading */}
       <div className="mx-auto mb-10 max-w-[490px] text-center">
-        <h2 className="text-[32px] font-semibold tracking-tight text-[#2d3f5a]">
+        <h2 className="sub-heading text-[32px] font-semibold tracking-tight text-[#2d3f5a]">
           FAQ's
         </h2>
 
@@ -87,7 +87,7 @@ function FAQ() {
                   text-[#131538]
                 "
               >
-                <span style={{fontSize: '14px', fontWeight: '600', color: '#2d2c3d'}}>{item.question}</span>
+                <span className="faq-ques" style={{fontSize: '14px', fontWeight: '600', color: '#2d2c3d'}}>{item.question}</span>
 
                 {/* Plus / Minus */}
                 <span
@@ -120,7 +120,7 @@ function FAQ() {
               >
                 <div className="overflow-hidden">
                   <p
-                    className="
+                    className="answer-sec
                       pr-8
                       text-[13px]
                       leading-relaxed

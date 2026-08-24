@@ -28,6 +28,7 @@ function Hero() {
         {/* Community */}
         <div
           className="
+          join-commit
             mb-4 flex items-center gap-2
             rounded-full border border-[#e3e9fe]
             bg-white/80
@@ -63,7 +64,7 @@ function Hero() {
 
         {/* Heading */}
         <h1
-          className="
+          className="heading
             max-w-[780px]
             text-[38px]
             font-bold
@@ -154,6 +155,7 @@ function Hero() {
             font-mono
             text-[15px]
             text-gray-400
+            install
           "
         >
           <span>
